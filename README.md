@@ -268,6 +268,7 @@ Borderline works are included when the VLM/MLLM is used as an agentic decision-m
 
 ## Related Lists
 
+* Awesome Embodied AI (BotsTest) [[repo](https://github.com/fendouai/awesome-embodied-ai)]
 * Awesome Embodied VLA/VA/VLN [[repo](https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln)]
 * Awesome Embodied AI [[repo](https://github.com/wadeKeith/Awesome-Embodied-AI)]
 * Awesome Embodied AI [[repo](https://github.com/haoranD/Awesome-Embodied-AI)]
